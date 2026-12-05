@@ -1,0 +1,333 @@
+# Kodi Media Center language file
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32001"
+msgid "Eqiva radiator thermostat"
+msgstr "Eqiva-Heizkörperthermostat"
+
+msgctxt "#32002"
+msgid "Discover thermostats"
+msgstr "Thermostate suchen"
+
+msgctxt "#32003"
+msgid "Scan for paired CC-RT-BLE thermostats"
+msgstr "Nach gekoppelten CC-RT-BLE-Thermostaten suchen"
+
+msgctxt "#32004"
+msgid "Devices"
+msgstr "Geräte"
+
+msgctxt "#32005"
+msgid "Thermostat"
+msgstr "Thermostat"
+
+msgctxt "#32006"
+msgid "Select thermostats"
+msgstr "Thermostate auswählen"
+
+msgctxt "#32011"
+msgid "MAC address"
+msgstr "MAC-Adresse"
+
+msgctxt "#32012"
+msgid "Name"
+msgstr "Name"
+
+msgctxt "#32013"
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgctxt "#32014"
+msgid "Preselect"
+msgstr "Vorauswahl"
+
+msgctxt "#32021"
+msgid "General settings"
+msgstr "Allgemeine Einstellungen"
+
+msgctxt "#32022"
+msgid "Temperature range"
+msgstr "Temperaturbereich"
+
+msgctxt "#32023"
+msgid "Minimum temperature"
+msgstr "Minimale Temperatur"
+
+msgctxt "#32024"
+msgid "Maximum temperature"
+msgstr "Maximale Temperatur"
+
+msgctxt "#32031"
+msgid "No thermostats configured. Run the discovery action in settings."
+msgstr "Keine Thermostate eingerichtet. Starte die Suche in den Einstellungen."
+
+msgctxt "#32032"
+msgid "Set target temperature"
+msgstr "Solltemperatur einstellen"
+
+msgctxt "#32033"
+msgid "Set target temperature"
+msgstr "Solltemperatur einstellen"
+
+msgctxt "#32034"
+msgid "Hold temperature"
+msgstr "Temperatur halten"
+
+msgctxt "#32035"
+msgid "%i hours"
+msgstr "%i Stunden"
+
+msgctxt "#32036"
+msgid "Hold %.1f°C"
+msgstr "%.1f°C halten"
+
+msgctxt "#32037"
+msgid "Stop boost"
+msgstr "Boost stoppen"
+
+msgctxt "#32038"
+msgid "Boost for 5 minutes"
+msgstr "5 Minuten boosten"
+
+msgctxt "#32039"
+msgid "Start boost"
+msgstr "Boost starten"
+
+msgctxt "#32040"
+msgid "Switch to auto mode"
+msgstr "Automatischen Modus einschalten"
+
+msgctxt "#32041"
+msgid "Switch to manual mode"
+msgstr "Manuellen Modus einschalten"
+
+msgctxt "#32042"
+msgid "Unlock thermostat"
+msgstr "Thermostat entsperren"
+
+msgctxt "#32043"
+msgid "Lock thermostat"
+msgstr "Thermostat sperren"
+
+msgctxt "#32044"
+msgid "Set mode"
+msgstr "Modus einstellen"
+
+msgctxt "#32045"
+msgid "Auto"
+msgstr "Automatisch"
+
+msgctxt "#32046"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "#32047"
+msgid "Vacation"
+msgstr "Abwesenheit"
+
+msgctxt "#32048"
+msgid "Boost"
+msgstr "Boost"
+
+msgctxt "#32049"
+msgid "Target temperature: %.1f°C"
+msgstr "Solltemperatur: %.1f°C"
+
+msgctxt "#32050"
+msgid "Valve"
+msgstr "Ventil"
+
+msgctxt "#32051"
+msgid "until"
+msgstr "bis"
+
+msgctxt "#32052"
+msgid "Set temperature"
+msgstr "Temperatur einstellen"
+
+msgctxt "#32053"
+msgid "All slots are occupied. Disable a device before scanning."
+msgstr "Alle Plätze sind belegt. Deaktiviere ein Gerät vor der Suche."
+
+msgctxt "#32054"
+msgid "Thermostat %i"
+msgstr "Thermostat %i"
+
+msgctxt "#32055"
+msgid "No thermostats found."
+msgstr "Keine Thermostate gefunden."
+
+msgctxt "#32056"
+msgid "No new devices found."
+msgstr "Keine neuen Geräte gefunden."
+
+msgctxt "#32057"
+msgid "%i thermostat(s) added."
+msgstr "%i Thermostat(e) hinzugefügt."
+
+msgctxt "#32058"
+msgid "Be patient ..."
+msgstr "Bitte warten ..."
+
+msgctxt "#32059"
+msgid "%s successful"
+msgstr "%s erfolgreich"
+
+msgctxt "#32060"
+msgid "%s failed. Try again?"
+msgstr "%s fehlgeschlagen. Erneut versuchen?"
+
+msgctxt "#32061"
+msgid "Synchronization failed. Try again!"
+msgstr "Synchronisierung fehlgeschlagen. Erneut versuchen!"
+
+msgctxt "#32062"
+msgid "Scanning completed"
+msgstr "Suche abgeschlossen"
+
+msgctxt "#32063"
+msgid "Communicating with thermostats..."
+msgstr "Kommunikation mit Thermostaten..."
+
+msgctxt "#32064"
+msgid "Set temperature to"
+msgstr "Temperatur einstellen auf"
+
+msgctxt "#32065"
+msgid "Hold temperature at"
+msgstr "Temperatur halten auf"
+
+msgctxt "#32066"
+msgid "Synchronizing current settings..."
+msgstr "Synchronisiere aktuelle Einstellungen..."
+
+msgctxt "#32067"
+msgid "Set temperature to"
+msgstr "Setze Temperatur auf"
+
+msgctxt "#32068"
+msgid "Set temperature to"
+msgstr "Setze Temperatur auf"
+
+msgctxt "#32069"
+msgid "Set mode to"
+msgstr "Setze Modus auf"
+
+msgctxt "#32070"
+msgid "Set boost mode to"
+msgstr "Setze Boost-Modus auf"
+
+msgctxt "#32071"
+msgid "Set lock mode to"
+msgstr "Setze Sperrmodus auf"
+
+msgctxt "#32076"
+msgid "Decimal separator"
+msgstr ","
+
+msgctxt "#32094"
+msgid "Specific date and time"
+msgstr "Bestimmtes Datum und Uhrzeit"
+
+msgctxt "#32095"
+msgid "Choose until when the temperature should be held"
+msgstr "Wähle aus, bis wann die Temperatur gehalten werden soll"
+
+msgctxt "#32096"
+msgid "Hold until date"
+msgstr "Halten bis Datum"
+
+msgctxt "#32097"
+msgid "Hold until time"
+msgstr "Halten bis Uhrzeit"
+
+msgctxt "#32098"
+msgid "Choose a valid future date and time"
+msgstr "Wähle ein gültiges Datum und eine gültige Uhrzeit in der Zukunft"
+
+msgctxt "#32077"
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgctxt "#32078"
+msgid "Icon"
+msgstr "Piktogramm"
+
+msgctxt "#32079"
+msgid "Addon"
+msgstr "Addon"
+
+msgctxt "#32080"
+msgid "Information"
+msgstr "Information"
+
+msgctxt "#32081"
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgctxt "#32082"
+msgid "Manual"
+msgstr "Manuell"
+
+msgctxt "#32083"
+msgid "Boost"
+msgstr "Boost"
+
+msgctxt "#32084"
+msgid "Timer"
+msgstr "Timer"
+
+msgctxt "#32085"
+msgid "Battery"
+msgstr "Batterie"
+
+msgctxt "#32086"
+msgid "Window"
+msgstr "Fenster"
+
+msgctxt "#32087"
+msgid "Living room"
+msgstr "Wohnzimmer"
+
+msgctxt "#32088"
+msgid "Bedroom"
+msgstr "Schlafzimmer"
+
+msgctxt "#32089"
+msgid "Kitchen"
+msgstr "Küche"
+
+msgctxt "#32090"
+msgid "Bathroom"
+msgstr "Badezimmer"
+
+msgctxt "#32091"
+msgid "Hall"
+msgstr "Flur"
+
+msgctxt "#32100"
+msgid "Thermostat 1"
+msgstr "Thermostat 1"
+
+msgctxt "#32101"
+msgid "Thermostat 2"
+msgstr "Thermostat 2"
+
+msgctxt "#32102"
+msgid "Thermostat 3"
+msgstr "Thermostat 3"
+
+msgctxt "#32103"
+msgid "Thermostat 4"
+msgstr "Thermostat 4"
+
+msgctxt "#32104"
+msgid "Thermostat 5"
+msgstr "Thermostat 5"

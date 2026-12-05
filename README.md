@@ -1,42 +1,43 @@
-# kodi-addon-eq3-thermostat
-Kodi addon in order to control eQ-3 thermostat
+# Kodi Addon for Eqiva Radiator Thermostats
 
+`script.eqiva` is a Kodi script addon for discovering and controlling Eqiva/CC-RT-BLE
+radiator thermostats from the Kodi device.
 
-[kodi-addon-eq3-thermostat.zip](/kodi-addon-eq3-thermostat.zip)
+## Features
 
+- Discover paired thermostats over local Bluetooth.
+- Select one or multiple configured thermostats.
+- Display and update current target temperature and valve status.
+- Set a target temperature.
+- Hold a target temperature for 1, 2, 3, 4, 6, 9, 12, or 24 hours.
+- Switch between automatic and manual mode.
+- Start or stop boost mode.
+- Lock or unlock thermostats.
+- Configure thermostat names, enabled state, preselection, order, and icon.
+- Use English or German user-interface text.
+- Show progress and success notifications using selected thermostat names.
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_1.png?raw=true">
+## Configuration
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_2.png?raw=true">
+Open the addon settings and use **Discover thermostats** to scan for local
+Eqiva devices. Discovered thermostats are assigned to available device slots.
+For each thermostat, Kodi settings allow:
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_3.png?raw=true">
+- Changing the display name.
+- Enabling or disabling the thermostat.
+- Preselecting it in the device dialog.
+- Changing its display order.
+- Selecting the addon, living-room, bedroom, kitchen, bathroom, or hall icon.
+- Configuring the minimum and maximum temperature range.
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_4.png?raw=true">
+## Requirements
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_5.png?raw=true">
+- Kodi with Python 3 support.
+- A Linux Kodi installation with local access to Bluetooth.
+- `bleak` available to the Kodi Python environment.
+- The Eqiva/CC-RT-BLE thermostat CLI included in the addon.
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_6.png?raw=true">
+## Installation
 
-<img src="plugin.audio.eq3/resources/assets/screenshot_7.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_8.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_9.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_10.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_11.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_14.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_15.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_16.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_17.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_18.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_19.png?raw=true">
-
-<img src="plugin.audio.eq3/resources/assets/screenshot_20.png?raw=true">
+Install `script.eqiva.3.0.0.zip` through Kodi using
+**Add-ons > Install from zip file**.

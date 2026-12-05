@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.eqiva" name="Eqiva radiator thermostat control" version="3.0.0"
+	provider-name="Heckie">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0" />
+		<import addon="xbmc.addon" version="20.0.0" />
+	</requires>
+	<extension point="xbmc.python.script" library="addon.py" />
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_gb">Eqiva radiator thermostat control</summary>
+		<description lang="en_gb">Eqiva radiator thermostat control</description>
+		<summary lang="de_de">Eqiva-Heizkörperthermostat-Steuerung</summary>
+		<description lang="de_de">Eqiva-Heizkörperthermostat-Steuerung</description>
+		<disclaimer lang="en_gb"></disclaimer>
+		<language></language>
+		<platform>linux</platform>
+		<license></license>
+		<forum></forum>
+		<website></website>
+		<email></email>
+		<source></source>
+		<news>v2.0.0 (2020-02-20)
+		- Migration to Kodi v19 alias Matrix
+		v3.0.0
+		- Refactored as a script addon with Kodi dialogs
+		</news>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon>
